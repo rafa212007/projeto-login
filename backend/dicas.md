@@ -13,3 +13,4 @@ npm i express cors nodemo
 
 npm install bcrypt
 npm install jsonwebtoken
+npm install nodemon
